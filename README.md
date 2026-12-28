@@ -34,6 +34,7 @@ No third-party packages are required for the calculator itself.
 ## Project structure
 
 ```text
+Neon-3D-Calculator/
 ├── calculator.py
 ├── README.md
 ├── screenshots/
@@ -54,7 +55,8 @@ On Windows, select **Add Python to PATH** during installation.
 ### 2. Clone the repository
 
 ```bash
-git clone https://github.com/kiransindam/Neon-3D-Python-Calculator.git
+git clone YOUR_GITHUB_REPOSITORY_URL
+cd Neon-3D-Calculator
 ```
 
 Alternatively, download the repository ZIP from GitHub and extract it.
@@ -230,9 +232,9 @@ Choose a license before publishing or redistributing the project. For example, y
 
 ## Author
 
-**Kiran Sindam**
+**Your Name**
 
-- GitHub: [Your GitHub Profile](https://github.com/kiransindam)
+- GitHub: [GitHub Profile](https://github.com/kiransindam)
 
 ---
 
