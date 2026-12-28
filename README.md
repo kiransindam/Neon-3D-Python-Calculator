@@ -232,9 +232,9 @@ Choose a license before publishing or redistributing the project. For example, y
 
 ## Author
 
-**Your Name**
+**Kiran Sindam**
 
-- GitHub: [Your GitHub Profile](https://github.com/your-username)
+- GitHub: [Your GitHub Profile](https://github.com/kiransindam)
 
 ---
 
