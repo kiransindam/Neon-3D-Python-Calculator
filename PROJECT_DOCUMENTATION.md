@@ -174,8 +174,8 @@ Neon-3D-Calculator/
 │   ├── calculator-home.png
 │   └── calculator-interaction.png
 │
-├── tests/
-│   └── test_calculations.py
+├── DOCUMENTATION/
+│   └── PROJECT_DOCUMENTATION.pdf
 │
 └── LICENSE
 ```
@@ -185,8 +185,8 @@ Neon-3D-Calculator/
 - `calculator.py` — Main Python application.
 - `README.md` — Short project introduction and instructions for the GitHub repository.
 - `.gitignore` — Lists files and folders Git should not track.
-- `screenshots/` — Optional screenshots for project documentation.
-- `tests/` — Optional automated tests.
+- `screenshots/` —  screenshots Image.
+- `DOCUMENTATION/` — Project documentation file.
 - `LICENSE` — Defines how other people may use and redistribute the project.
 
 The `screenshots/`, `tests/`, and `LICENSE` items are optional until they are created. Do not add empty or placeholder files just to match this structure.
@@ -674,7 +674,7 @@ Replace the placeholder URL with the actual URL copied from GitHub:
 
 ```bash
 git branch -M main
-git remote add origin YOUR_GITHUB_REPOSITORY_URL
+git remote add origin https://github.com/kiransindam/Neon-3D-Python-Calculator.git
 git push -u origin main
 ```
 
@@ -785,8 +785,8 @@ The first version provides a foundation for future improvements such as scientif
 
 ## Author and repository
 
-**Author:** Your Name  
-**GitHub:** https://github.com/your-username  
+**Author:** Kiran Sindam  
+**GitHub:**  https://github.com/kiransindam/Neon-3D-Python-Calculator  
 **Repository:** Neon-3D-Python-Calculator
 
 Replace the author and GitHub placeholders with your actual details before publishing.
