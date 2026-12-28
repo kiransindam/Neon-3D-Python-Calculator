@@ -175,7 +175,7 @@ Neon-3D-Calculator/
 │   └── calculator-interaction.png
 │
 ├── DOCUMENTATION/
-│   └── PROJECT_DOCUMENTATION.pdf
+│   └── PROJECT_DOCUMENTATION.md
 │
 └── LICENSE
 ```
