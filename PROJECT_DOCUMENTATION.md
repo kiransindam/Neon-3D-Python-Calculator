@@ -172,7 +172,6 @@ Neon-3D-Calculator/
 │
 ├── screenshots/
 │   ├── calculator-home.png
-│   └── calculator-interaction.png
 │
 ├── DOCUMENTATION/
 │   └── PROJECT_DOCUMENTATION.md
