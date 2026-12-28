@@ -55,7 +55,7 @@ On Windows, select **Add Python to PATH** during installation.
 ### 2. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/kiransindam/Neon-3D-Python-Calculator
 cd Neon-3D-Calculator
 ```
 
